@@ -64,5 +64,164 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Neattrim is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://neattrim.com/
+Neattrim provides AI-powered everyday tools for humans and agents, offering video compression, trimming, subtitle generation, background removal, and more. The platform supports multiple languages, a developer API with detailed documentation, pricing plans, and a status page. It emphasizes security with a security.txt and offers support via contact forms and grievance officer contacts. The service is accessible via web and API endpoints for integration into applications.
+
+**Areas:** Video Tools · Audio Tools · Image Tools · PDF Tools · Developer Tools · AI Tools · On‑device Tools
+
+## Neattrim on APIs.io
+
+Everything profiled for Neattrim is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neattrim-com/](https://apis.io/providers/neattrim-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Neattrim Account API](https://apis.io/apis/neattrim-com/neattrim-com-account-api/) — Account endpoints
+- [Neattrim API keys API](https://apis.io/apis/neattrim-com/neattrim-com-api-keys-api/) — API keys endpoints
+- [Neattrim Batches API](https://apis.io/apis/neattrim-com/neattrim-com-batches-api/) — Batches endpoints
+- [Neattrim Billing API](https://apis.io/apis/neattrim-com/neattrim-com-billing-api/) — Billing endpoints
+- [Neattrim Devices API](https://apis.io/apis/neattrim-com/neattrim-com-devices-api/) — Devices endpoints
+- [Neattrim Discovery API](https://apis.io/apis/neattrim-com/neattrim-com-discovery-api/) — Discovery endpoints
+- [Neattrim Files API](https://apis.io/apis/neattrim-com/neattrim-com-files-api/) — Files endpoints
+- [Neattrim Inbound webhooks API](https://apis.io/apis/neattrim-com/neattrim-com-inbound-webhooks-api/) — Inbound webhooks endpoints
+- [Neattrim Jobs API](https://apis.io/apis/neattrim-com/neattrim-com-jobs-api/) — Jobs endpoints
+- [Neattrim Library API](https://apis.io/apis/neattrim-com/neattrim-com-library-api/) — Library endpoints
+- [Neattrim Ops API](https://apis.io/apis/neattrim-com/neattrim-com-ops-api/) — Health and status endpoints
+- [Neattrim Telemetry API](https://apis.io/apis/neattrim-com/neattrim-com-telemetry-api/) — Telemetry endpoints
+- [Neattrim Tools API](https://apis.io/apis/neattrim-com/neattrim-com-tools-api/) — Tools endpoints
+- [Neattrim Uploads API](https://apis.io/apis/neattrim-com/neattrim-com-uploads-api/) — Uploads endpoints
+- [Neattrim Usage API](https://apis.io/apis/neattrim-com/neattrim-com-usage-api/) — Usage endpoints
+- [Neattrim Webhooks API](https://apis.io/apis/neattrim-com/neattrim-com-webhooks-api/) — Webhooks endpoints
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Neattrim Com Webhooks](https://apis.io/asyncapis/neattrim-com/neattrim-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Neattrim Agentic Access](https://apis.io/agentic-access/neattrim-com/neattrim-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Config](https://apis.io/schemas/neattrim-com/neattrim-com-config/)
+- [DubVideoInput](https://apis.io/schemas/neattrim-com/neattrim-com-dub-video-input/)
+- [EditVideoInput](https://apis.io/schemas/neattrim-com/neattrim-com-edit-video-input/)
+- [Job](https://apis.io/schemas/neattrim-com/neattrim-com-job/)
+- [Me](https://apis.io/schemas/neattrim-com/neattrim-com-me/)
+- [SmartEditVideoInput](https://apis.io/schemas/neattrim-com/neattrim-com-smart-edit-video-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Neattrim Com Context](https://apis.io/jsonld/neattrim-com/neattrim-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Neattrim API Rules](https://apis.io/rules/neattrim-com/neattrim-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Neattrim Authentication](https://apis.io/security/neattrim-com/neattrim-com-authentication/)
+- [Neattrim Domain Security](https://apis.io/security/neattrim-com/neattrim-com-domain-security/)
+- [Neattrim Vulnerability Disclosure](https://apis.io/security/neattrim-com/neattrim-com-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Neattrim Scopes](https://apis.io/scopes/neattrim-com/neattrim-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Neattrim Plans Pricing](https://apis.io/plans/neattrim-com/neattrim-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://neattrim.com/)
+- [Documentation](https://neattrim.com/docs)
+- [Getting started](https://neattrim.com/docs/quickstart)
+- [API reference](https://neattrim.com/docs)
+- [Pricing](https://neattrim.com/pricing)
+- [Support](https://neattrim.com/help/contact)
+- [Changelog](https://neattrim.com/changelog)
+- [Security](https://neattrim.com/contact#security)
+- [Terms of service](https://neattrim.com/terms)
+- [Privacy policy](https://neattrim.com/privacy)
+- [Status](https://neattrim.com/status)
+
+## API Evangelist rating
+
+**Kin Score 67.4** — exemplar · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 68.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 66.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neattrim-com/](https://apis.io/providers/neattrim-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Neattrim: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/neattrim-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
